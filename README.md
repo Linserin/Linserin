@@ -25,6 +25,8 @@ I'm learning the Go Lang currently.
 
 How to reach me: [Email](mailto:ly@linserin.work) | [Telegram](https://t.me/Linserin_Init)
 
+- Avatar: [Pixiv](https://www.pixiv.net/artworks/147100192)
+
 ## Skills:
 
 - [![My Skills](https://skillicons.dev/icons?i=git,linux,debian,github,golang,markdown,vscode,cloudflare&theme=dark&perline=15)](https://skillicons.dev)
@@ -39,4 +41,5 @@ How to reach me: [Email](mailto:ly@linserin.work) | [Telegram](https://t.me/Lins
 ![](https://github.com/linserin/github-stats/blob/generated/overview.svg#gh-light-mode-only)
 ![](https://github.com/linserin/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 ![](https://github.com/linserin/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+
 [by `jstrieb/github-stats`.](https://github.com/jstrieb/github-stats)
