@@ -41,5 +41,3 @@ How to reach me: [Email](mailto:ly@linserin.work) | [Telegram](https://t.me/Lins
 ![](https://github.com/linserin/github-stats/blob/generated/overview.svg#gh-light-mode-only)
 ![](https://github.com/linserin/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 ![](https://github.com/linserin/github-stats/blob/generated/languages.svg#gh-light-mode-only)
-
-[by `jstrieb/github-stats`.](https://github.com/jstrieb/github-stats)
