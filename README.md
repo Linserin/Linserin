@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Hi,I'm Linserin Yang, open source enthusiast.
+Hi, I'm Linserin Yang, open source enthusiast.
 
 I'm learning the Go Lang currently.
 
@@ -33,7 +33,8 @@ How to reach me: [Email](mailto:ly@linserin.work) | [Telegram](https://t.me/Lins
 - `Ctrl+C`,`Ctrl+V`: 🔥🔥 **100%**
 
 ## I Contributed
-- [fastbin-rewritten](https://github.com/jozsefsallai/fastbin-rewritten/), a powerful and modern code pastebin.
+- [fastbin-rewritten](https://github.com/jozsefsallai/fastbin-rewritten/)
+  - Feat add: Vercel Blob Storage Support & Using hCaptcha to prevent abuse.
 
 ## Stats
 
