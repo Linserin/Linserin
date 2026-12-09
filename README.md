@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 Hi, I'm Linserin Yang, open source enthusiast.
 
-I'm learning the Go Lang currently.
+Building CLI tools with [Go](https://golang.google.cn). Also exploring frontend world.
 
 🌎 [Blog](http://linserin.work)
 
